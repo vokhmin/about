@@ -34,7 +34,7 @@ Master of Science (MS), Automation Engineer Technology/Technician
 ## Experience
 
 ### Software Engineer
-Oct 2025 - Present
+Oct 2024 - Present
 **Venga**
 Responsibilities:
 - Developing the backend for a crypto-wallet using Java 21, Spring Framework, Postrgesql, Kafka, etc..
@@ -43,7 +43,7 @@ Responsibilities:
 - Integrating with various blockchain networks (ETH, BTC, TRX, Solana, and their tokens ERC20, TRC20, etc.) to facilitate seamless digital asset management.
 - Working within an Agile team to deliver high-quality software solutions in a fast-paced environment.
 
-### Software Development Engineer
+### Software Developer
 **Spotware Systems**  
 Jun 2021 - Aug 2024  
 Responsibilities:
@@ -53,7 +53,7 @@ Responsibilities:
 - Contributed to migrating this Docker/Compose solution to a Kubernetes-based platform.
 - Dedicated considerable time to infrastructure tasks, refining existing code and tests for enhanced simplicity and efficiency.
 
-### Software Development Engineer
+### Software Engineer
 **hoolah** \
 Feb 2020 – Jun 2021 (1 year 5 months) \
 Responsibilities:
