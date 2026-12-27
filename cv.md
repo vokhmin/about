@@ -77,7 +77,7 @@ Responsibilities:
 **Self-Employed**  
 Mar 2015 - Dec 2015 (10 months)
 
-### Software Development Engineer
+### Java Backend Developer
 **Deutsche Bank**  
 Jul 2014 - Feb 2015 (8 months)  
 Responsibilities:
